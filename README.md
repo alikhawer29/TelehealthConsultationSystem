@@ -462,3 +462,13 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 **Built with ❤️ for the future of digital healthcare**
 
 *TelehealthConsultationSystem - Transforming healthcare delivery through technology*
+
+---
+
+## 👤 Author
+
+**Khawer Ali** — Senior Software Engineer & Tech Lead (Node.js, Laravel, React, React Native, Claude AI), Karachi, Pakistan.
+
+[Portfolio](https://khawerali.vercel.app) · [LinkedIn](https://www.linkedin.com/in/khawer95) · [GitHub](https://github.com/alikhawer29)
+
+Frontend for this API: [TelehealthConsultationSystem-Frontend](https://github.com/alikhawer29/TelehealthConsultationSystem-Frontend)
